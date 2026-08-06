@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Golden Gums</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="loading">
+
+    <div class="loading-logo">
+        GOLDEN GUMS
+    </div>
+
+</div>
+
+<header>
+
+    <div class="logo">
+        GOLDEN GUMS
+    </div>
+
+
+    <nav>
+
+        <a href="#inicio">Início</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+
+    </nav>
+
+
+</header>
+
+
+
+
+<section id="inicio" class="hero">
+
+
+    <div class="overlay"></div>
+
+
+    <div class="hero-content">
+
+
+        <h1>
+            O sabor do luxo
+        </h1>
+
+
+        <p>
+            Balas de goma premium,
+            criadas para uma experiência única.
+        </p>
+
+
+        <button>
+            Explorar sabores
+        </button>
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<section id="produtos" class="produtos">
+
+
+<h2>
+Nossos Produtos
+</h2>
+
+
+
+<div class="cards">
+
+
+
+<div class="card">
+
+    <img src="images/urso.jpg">
+
+<h3>
+    Urso
+</h3>
+
+    <p>
+        Sabor tropical premium
+        com toque refrescante.
+    </p>
+
+    <span>
+        R$ 9,90
+    </span>
+
+    <button onclick="abrirProduto(
+'urso.jpg',
+'Urso',
+'Uma bala de goma premium com sabor marcante e textura macia.',
+'R$ 9,90'
+)">
+
+    Ver produto
+
+    </button>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+    <img src="images/cogumelo.jpg">
+
+    <h3>
+        Cogumelo
+    </h3>
+
+    <p>
+        Uma experiência diferente
+        e exclusiva.
+    </p>
+
+    <span>
+        R$ 12,90
+    </span>
+
+    <button onclick="abrirProduto(
+    'cogumelo.jpg',
+    'Cogumelo',
+    'Uma experiência diferente e exclusiva.',
+    'R$ 12,90'
+    )">
+
+    Ver produto
+
+    </button>
+
+</div>
+
+
+
+
+
+<div class="card">
+
+    <img src="images/caveira.jpg">
+
+    <h3>
+        Caveira
+    </h3>
+
+    <p>
+        Design marcante
+        e sabor intenso.
+    </p>
+
+    <span>
+        R$ 12,90
+    </span>
+
+
+    <button onclick="abrirProduto(
+    'caveira.jpg',
+    'Caveira',
+    'Design marcante com sabor intenso e único.',
+    'R$ 12,90'
+    )">
+
+    Ver produto
+
+    </button>
+
+
+</div>
+
+
+
+
+
+<div class="card">
+
+    <img src="images/emoji.jpg">
+
+
+    <h3>
+        Emoji
+    </h3>
+
+
+    <p>
+        Divertido, colorido
+        e cheio de sabor.
+    </p>
+
+
+    <span>
+        R$ 9,90
+    </span>
+
+
+    <button onclick="abrirProduto(
+    'emoji.jpg',
+    'Emoji',
+    'Colorido, divertido e perfeito para qualquer momento.',
+    'R$ 9,90'
+    )">
+
+
+    Ver produto
+
+
+    </button>
+
+
+</div>
+
+
+
+
+
+
+<div class="card">
+
+
+    <img src="images/cristalquantico.jpg">
+
+
+    <h3>
+        Cristal Quântico
+    </h3>
+
+
+    <p>
+        Nossa edição especial
+        premium.
+    </p>
+
+
+    <span>
+        R$ 14,90
+    </span>
+
+
+
+    <button onclick="abrirProduto(
+    'cristalquantico.jpg',
+    'Cristal Quântico',
+    'A edição especial premium da Golden Gums.',
+    'R$ 14,90'
+    )">
+
+
+    Ver produto
+
+
+    </button>
+
+
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<section id="sobre" class="sobre">
+
+
+<h2>
+Sobre a Golden Gums
+</h2>
+
+
+<p>
+A Golden Gums é uma loja fictícia criada como
+projeto de desenvolvimento web, unindo uma
+identidade visual premium, design moderno e uma
+experiência digital inspirada em marcas de luxo.
+
+Criada por Gabriel Lorêdo, este projeto foi desenvolvido
+com foco em programação, criatividade e design,
+explorando tecnologias como HTML, CSS e JavaScript.
+</p>
+
+
+</section>
+
+
+
+
+
+
+<section id="contato" class="contato">
+
+
+<h2>
+Contato
+</h2>
+
+
+<p>
+Entre em contato para pedidos e informações.
+</p>
+
+
+<p>
+Instagram: @goldengums
+</p>
+
+
+</section>
+
+
+
+
+
+
+<div class="modal" id="modal">
+
+
+    <div class="modal-content">
+
+
+        <span class="fechar">
+            ×
+        </span>
+
+
+        <img id="modal-img">
+
+
+        <h2 id="modal-nome"></h2>
+
+
+        <p id="modal-desc"></p>
+
+
+        <h3 id="modal-preco"></h3>
+
+
+        <button onclick="comprar()">
+    Comprar agora
+</button>
+
+
+    </div>
+
+
+</div>
+
+
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
